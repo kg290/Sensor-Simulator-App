@@ -1,4 +1,4 @@
-# EDI Sensor Simulator App
+# Sensor Simulator App
 
 Multi-modal sensor simulator for Android that generates realistic EMG, Eye Tracker, Sip-and-Puff signals and captures real gyroscope data, then transmits everything to a PC via TCP.
 
